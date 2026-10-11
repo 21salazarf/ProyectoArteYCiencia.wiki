@@ -12,7 +12,6 @@
 |---|---|
 | **Revisor** | Fabio Salazar |
 
-Revisión hecha sobre el commit `18e08f7` ("Entrega relese 4") de la rama `main`.
 
 ---
 
